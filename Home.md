@@ -5,6 +5,8 @@ What we need:
 - A [pre-burnination process](../Pre-Burnination-process)
 - get mass tag actual tag destructions out of the way sooner rather than later
 that'd clear up 3+ year old meta stuff  
+- burnination list on [meta](https://meta.stackoverflow.com/questions/tagged/burninate-request+-[status-completed]+-[status-declined])
+- SEDE Classification [query](http://data.stackexchange.com/meta.stackoverflow/query/493425/burninate-priority-list)
 
 - Shog9's points:
 
