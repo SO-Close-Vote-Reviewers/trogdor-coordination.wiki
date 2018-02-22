@@ -2,7 +2,7 @@ Welcome to the trogdor-coordination wiki!
 
 What we need:
 
-- A pre-burnination process  
+- A [pre-burnination process](../Pre-Burnination-process)
 - get mass tag actual tag destructions out of the way sooner rather than later
 that'd clear up 3+ year old meta stuff  
 
