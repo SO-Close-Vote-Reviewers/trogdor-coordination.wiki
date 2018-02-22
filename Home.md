@@ -7,7 +7,8 @@ What we need:
 that'd clear up 3+ year old meta stuff  
 - burnination list on [meta](https://meta.stackoverflow.com/questions/tagged/burninate-request+-[status-completed]+-[status-declined])
 - SEDE Classification [query](http://data.stackexchange.com/meta.stackoverflow/query/493425/burninate-priority-list)
-
+- [Current Burnination process](https://meta.stackoverflow.com/questions/324070/what-is-the-process-for-tag-removal-burnination)
+- [Shog9's MSE guidance on tag management](https://meta.stackexchange.com/a/239191/158100)  
 - Shog9's points:
 
 1. Get rid of burninate requests that are stupid. This means EVERY SINGLE REQUEST that builds on that damn "no one is an expert at this" rationale. Tags are bad because they're ambiguous or somehow harm the site, not because some random jackass never stepped outside of their web-dev cave.  
