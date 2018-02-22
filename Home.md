@@ -9,7 +9,7 @@ that'd clear up 3+ year old meta stuff
 - SEDE Classification [query](http://data.stackexchange.com/meta.stackoverflow/query/493425/burninate-priority-list)
 - [Current Burnination process](https://meta.stackoverflow.com/questions/324070/what-is-the-process-for-tag-removal-burnination)
 - [Shog9's MSE guidance on tag management](https://meta.stackexchange.com/a/239191/158100)  
-- Shog9's points:
+- Shog9's points from chat at the initial discussion:
 
 1. Get rid of burninate requests that are stupid. This means EVERY SINGLE REQUEST that builds on that damn "no one is an expert at this" rationale. Tags are bad because they're ambiguous or somehow harm the site, not because some random jackass never stepped outside of their web-dev cave.  
 2. Identify tags that primarily need disambiguation: tag would be good but means two completely different things (NOT two mostly-the-same things in two different contexts). These can be automated to a high degree, but folks get lost talking about burnination when they need to be figuring out a disambiguation strategy.  
