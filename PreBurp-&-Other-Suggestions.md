@@ -264,12 +264,14 @@ Curate-burn +
 ### 12) Miscellaneous Miscellaneous
 
 1. Blacklisting tags
+   1. Reserve closing of a `pre_burp` Q for blacklisted tags only? 
 1. "DO NOT USE" on tags
+   1. How to deal with it being ignored?
 1. Leveraging robo-reviewers
 1. SEDE query to return priority candidates
    1. http://data.stackexchange.com/meta.stackoverflow/query/493425/burninate-priority-list
-   1. Max 100-200 Qs
-   1. Bad (low vote count) Qs
+   1. Max 100-200 Qs?
+   1. Bad (low vote count) Qs?
 <br><br>
 ### 13) Wish List - never happening (or maybe in 6 to 8 years)
 
