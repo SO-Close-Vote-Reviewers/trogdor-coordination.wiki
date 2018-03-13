@@ -286,6 +286,6 @@ Curate-burn +
 1. Make CVQ votes on current burnination tag not count against daily cv total.
 1. Make cvs on current burnination tag not count against daily cv total!
 1. Double the number of CVQ reviews allowed on current burnination tag
-
+<br><br><br>
 ![](https://i.stack.imgur.com/Zm85C.png)
 <sub><sub>Image courtesy of Shog9</sub></sub>
