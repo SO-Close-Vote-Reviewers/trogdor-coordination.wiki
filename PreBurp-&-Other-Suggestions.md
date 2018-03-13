@@ -250,7 +250,14 @@ Useful for cleanups, curate-burns
    1. Allows efficient loading up of the review queue, without overloading
    1. Can triage multiple requests in preparation for burninations, ie cue them up
    1. With a custom or Google Sheets or Chat Room solution, could auto track cvs
-   1. Allows more efficient use of cvs, e.g. if you don't have enough cvs left to cover all the Qs, best NOT to vote on Qs @4cvs
+   1. Allows more efficient use of cvs:
+      1. If you don't have enough cvs left to cover all the Qs, it is best NOT to vote on Qs @4cvs:
+         1. If there is a excess of reviewers - makes no difference 
+         1. If there are not quite enough reviewers - allows the next reviewer with enough cvs to cover to use them all
+         1. If there are precisely *no* other reviewers available for the next 4 days:
+            1. Only in this worst case scenario is it better to nail the Qs @4cvs
+            1. However, for this case (and whenever the queue is stalling) the better solution would be to bring it to the attention of SOCVR
+   1. Allows loading up the queue with the same close-reason Qs for easier reviewing
 1. Problems
    1. Possible vandalism - might need to grant access on an individual basis
 <br><br>
